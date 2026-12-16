@@ -8,6 +8,7 @@ Tes données restent sur tes appareils : pas de compte, pas de serveur.
 
 - Routines du jour, rappels et minuteur
 - Sommeil, poids, eau, humeur et note du jour
+- Nuits notées toutes seules avec une montre Nothing ou CMF, sur Android (Plus, Ma montre)
 - Repas de la semaine et liste de courses
 - Séances de sport, records et muscles travaillés, avec import depuis Lyfta
 - Objectifs, niveaux, succès et ambiances à débloquer
